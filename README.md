@@ -1,8 +1,8 @@
 # 2027 医疗临床校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），共 86 个，每天自动更新。
+最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），共 82 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_medical_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,10 +50,10 @@
 
 ## 目录
 
-- [医生/医技](#医生医技)（57）
+- [医生/医技](#医生医技)（52）
 - [临床试验](#临床试验)（20）
+- [医疗器械](#医疗器械)（5）
 - [护士/护理](#护士护理)（5）
-- [医疗器械](#医疗器械)（4）
 
 ## 医生/医技
 
@@ -111,11 +111,6 @@
 | 航天中心医院 | 2027-耳鼻喉医师岗(J21425) | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166116.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
 | 南昌红谷滩普瑞眼科医院 | 影像医生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162637.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
 | 南昌红谷滩普瑞眼科医院 | 眼科医生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
-| 山西太钢医疗 | 神经外科医师(J20318) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157884.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
-| 山西太钢医疗 | 烧伤外科医师(J20319) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
-| 山西太钢医疗 | 普外科医师(J20320) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157882.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
-| 山西太钢医疗 | 重症医学科医师(J20316) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157881.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
-| 山西太钢医疗 | 骨科医师(J20317) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157880.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80) |
 
 ## 临床试验
 
@@ -142,24 +137,25 @@
 | Thermo Fisher Scientific | FSP Trainee CRA | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C) |
 | 航天中心医院 | 2027-临床药理室研究岗(J21384) | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C) |
 
-## 护士/护理
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 首都医科大学附属北京安定医院 | 2027临床护理岗（编外） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200654.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
-| 通用医疗西安医院 | 临床护士(J21469) | 西安 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
-| 航天中心医院 | 2027-护理岗2(J21417) | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
-| 中铁十二局集团有限公司中心医院 | 护理(J21467) | 太原 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
-| 泰康 | 之家-鲤园（筹）-护士(J90806) | 泉州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157762.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
-
 ## 医疗器械
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 北芯生命 | 研发工程师-新型血管介入钙化治疗 | 深圳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0) |
 | GE HEALTHCARE | Quality & Regulatory Leadership Program | 无锡 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204616.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0) |
 | 浙江大学绍兴研究院 | 博士后（大健康）（再生医学团队） | 绍兴 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188578.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0) |
 | 康龙化成临床研究服务 | 2027届-博士-医疗器械检测专员-宁波 | 宁波 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1182792.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0) |
 | 华润新康医疗科技 | 华润医疗器械管培生 | 北京 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172441.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0) |
+
+## 护士/护理
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 国投健康医养产业发展 | 照护师 | 葫芦岛 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
+| 首都医科大学附属北京安定医院 | 2027临床护理岗（编外） | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200654.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
+| 通用医疗西安医院 | 临床护士(J21469) | 西安 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
+| 航天中心医院 | 2027-护理岗2(J21417) | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
+| 中铁十二局集团有限公司中心医院 | 护理(J21467) | 太原 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86) |
 
 ## 说明
 

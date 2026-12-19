@@ -1,7 +1,121 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216640,
+      "title": "研发工程师-新型血管介入钙化治疗",
+      "company": "北芯生命",
+      "brand": "北芯生命",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "listed"
+      ],
+      "url": "https://insight-med.zhiye.com/campus/detail?jobAdId=7f585e52-fb05-4358-a753-d67b610bac91",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医疗器械",
+      "category_l3": "医疗器械研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "物理学类",
+        "机械工程",
+        "生物医学工程"
+      ],
+      "graduation_requirement": "2024-2027届博士",
+      "major_requirement": "机械工程、生物医学工程、物理、电子工程等理工科背景优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数理基础能力"
+      ],
+      "posted_at": "2026-12-18T08:39:30",
+      "first_seen_at": "2026-12-18T21:37:39.756978",
+      "last_seen_at": "2026-12-18T21:38:59.205990"
+    },
+    {
+      "id": 1215303,
+      "title": "照护师",
+      "company": "国投健康医养产业发展（葫芦岛）有限公司",
+      "brand": "国投健康医养产业发展",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231962300523747326",
+      "status": "open",
+      "cities": [
+        "葫芦岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "葫芦岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "护士/护理",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "养老护理员证书",
+        "护工证书"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T19:18:59.005851",
+      "last_seen_at": "2026-12-18T19:51:12.660352"
+    },
     {
       "id": 1213984,
       "title": "临床协调专员（济南）",
@@ -53,7 +167,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-17T19:39:13.091734"
+      "last_seen_at": "2026-12-18T19:39:41.670323"
     },
     {
       "id": 1213976,
@@ -107,7 +221,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-17T19:37:08.462836"
+      "last_seen_at": "2026-12-18T19:38:42.964177"
     },
     {
       "id": 1213985,
@@ -160,7 +274,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-17T19:39:18.068787"
+      "last_seen_at": "2026-12-18T19:39:41.670323"
     },
     {
       "id": 1213978,
@@ -213,7 +327,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-17T19:37:18.994124"
+      "last_seen_at": "2026-12-18T19:38:42.964177"
     },
     {
       "id": 1214532,
@@ -265,7 +379,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-17T20:37:04.571654"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1214531,
@@ -317,7 +431,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-17T20:37:02.913161"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1214530,
@@ -371,7 +485,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-17T20:37:00.905779"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1214529,
@@ -425,7 +539,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-17T20:37:03.201966"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1214528,
@@ -477,7 +591,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-17T20:37:02.439250"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1209539,
@@ -537,7 +651,7 @@
       ],
       "posted_at": "2026-12-15T03:32:08",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1209541,
@@ -602,7 +716,7 @@
       ],
       "posted_at": "2026-12-15T03:07:18",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-17T19:24:22.179687"
+      "last_seen_at": "2026-12-18T19:25:02.334639"
     },
     {
       "id": 1210382,
@@ -659,7 +773,7 @@
       ],
       "posted_at": "2026-12-15T01:51:51",
       "first_seen_at": "2026-12-15T20:58:20.533539",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1204616,
@@ -710,7 +824,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:55:00.597955",
-      "last_seen_at": "2026-12-17T20:21:01.786904"
+      "last_seen_at": "2026-12-18T19:55:13.651907"
     },
     {
       "id": 1202757,
@@ -776,7 +890,7 @@
       ],
       "posted_at": "2026-12-10T03:28:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1200642,
@@ -831,7 +945,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1200639,
@@ -884,7 +998,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1200638,
@@ -936,7 +1050,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1200650,
@@ -992,7 +1106,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1200654,
@@ -1045,7 +1159,7 @@
       ],
       "posted_at": "2026-12-09T05:46:55",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-17T19:59:15.213784"
+      "last_seen_at": "2026-12-18T20:07:18.734714"
     },
     {
       "id": 1201141,
@@ -1097,7 +1211,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:39:30",
       "first_seen_at": "2026-12-09T21:29:17.525833",
-      "last_seen_at": "2026-12-17T20:40:56.606774"
+      "last_seen_at": "2026-12-18T20:51:08.247567"
     },
     {
       "id": 1200946,
@@ -1144,7 +1258,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1197046,
@@ -1204,7 +1318,7 @@
       ],
       "posted_at": "2026-12-08T08:53:47",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1198270,
@@ -1259,7 +1373,7 @@
       ],
       "posted_at": "2026-12-08T08:44:21",
       "first_seen_at": "2026-12-08T20:41:23.925916",
-      "last_seen_at": "2026-12-17T21:46:38.093961"
+      "last_seen_at": "2026-12-18T21:58:43.753588"
     },
     {
       "id": 1192870,
@@ -1311,7 +1425,7 @@
       ],
       "posted_at": "2026-12-04T06:00:50",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1192871,
@@ -1363,7 +1477,7 @@
       ],
       "posted_at": "2026-12-04T06:00:06",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1192872,
@@ -1415,7 +1529,7 @@
       ],
       "posted_at": "2026-12-04T05:59:17",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1192873,
@@ -1469,7 +1583,7 @@
       ],
       "posted_at": "2026-12-04T05:58:45",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1192874,
@@ -1521,7 +1635,7 @@
       ],
       "posted_at": "2026-12-04T05:58:01",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1188578,
@@ -1573,7 +1687,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1187041,
@@ -1627,7 +1741,7 @@
       ],
       "posted_at": "2026-12-02T14:57:03",
       "first_seen_at": "2026-12-03T17:16:50.444040",
-      "last_seen_at": "2026-12-17T19:37:53.326138"
+      "last_seen_at": "2026-12-18T19:39:41.670323"
     },
     {
       "id": 1187784,
@@ -1679,7 +1793,7 @@
       ],
       "posted_at": "2026-12-02T09:37:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187785,
@@ -1733,7 +1847,7 @@
       ],
       "posted_at": "2026-12-02T09:36:53",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187786,
@@ -1787,7 +1901,7 @@
       ],
       "posted_at": "2026-12-02T09:36:24",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187792,
@@ -1841,7 +1955,7 @@
       ],
       "posted_at": "2026-12-02T09:35:56",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187793,
@@ -1895,7 +2009,7 @@
       ],
       "posted_at": "2026-12-02T09:35:31",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187809,
@@ -1950,7 +2064,7 @@
       ],
       "posted_at": "2026-12-02T09:05:21",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187810,
@@ -2005,7 +2119,7 @@
       ],
       "posted_at": "2026-12-02T09:02:30",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187811,
@@ -2060,7 +2174,7 @@
       ],
       "posted_at": "2026-12-02T09:00:20",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187812,
@@ -2115,7 +2229,7 @@
       ],
       "posted_at": "2026-12-02T08:56:58",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187813,
@@ -2169,7 +2283,7 @@
       ],
       "posted_at": "2026-12-02T08:54:44",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187816,
@@ -2218,7 +2332,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:33:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187817,
@@ -2267,7 +2381,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:40",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187818,
@@ -2316,7 +2430,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:03",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1184835,
@@ -2389,7 +2503,7 @@
       ],
       "posted_at": "2026-12-02T05:53:20",
       "first_seen_at": "2026-12-03T16:15:16.567747",
-      "last_seen_at": "2026-12-17T19:17:58.878041"
+      "last_seen_at": "2026-12-18T19:18:49.327183"
     },
     {
       "id": 1189513,
@@ -2447,7 +2561,7 @@
       ],
       "posted_at": "2026-12-02T02:48:08",
       "first_seen_at": "2026-12-03T18:16:49.045104",
-      "last_seen_at": "2026-12-17T21:18:23.484562"
+      "last_seen_at": "2026-12-18T21:28:24.966317"
     },
     {
       "id": 1187819,
@@ -2502,7 +2616,7 @@
       ],
       "posted_at": "2026-12-02T02:26:25",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187820,
@@ -2555,7 +2669,7 @@
       "skills": [],
       "posted_at": "2026-12-02T02:10:38",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187834,
@@ -2606,7 +2720,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187833,
@@ -2657,7 +2771,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187832,
@@ -2708,7 +2822,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187831,
@@ -2759,7 +2873,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187830,
@@ -2810,7 +2924,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187841,
@@ -2861,7 +2975,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187840,
@@ -2914,7 +3028,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187839,
@@ -2965,7 +3079,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187837,
@@ -3022,7 +3136,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1187836,
@@ -3076,7 +3190,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1188507,
@@ -3129,7 +3243,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188506,
@@ -3182,7 +3296,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188505,
@@ -3235,7 +3349,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188504,
@@ -3288,7 +3402,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188503,
@@ -3342,7 +3456,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188354,
@@ -3394,7 +3508,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188329,
@@ -3449,7 +3563,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1182790,
@@ -3516,7 +3630,7 @@
       ],
       "posted_at": "2026-11-30T13:13:45",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1182791,
@@ -3594,7 +3708,7 @@
       ],
       "posted_at": "2026-11-30T13:12:21",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1182792,
@@ -3653,7 +3767,7 @@
       ],
       "posted_at": "2026-11-30T13:11:05",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1182789,
@@ -3738,7 +3852,7 @@
       ],
       "posted_at": "2026-11-30T12:24:24",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-17T20:13:38.223912"
+      "last_seen_at": "2026-12-18T20:19:18.893808"
     },
     {
       "id": 1172874,
@@ -3791,7 +3905,7 @@
       ],
       "posted_at": "2026-11-25T14:29:06",
       "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-17T19:22:21.929434"
+      "last_seen_at": "2026-12-18T19:23:02.621909"
     },
     {
       "id": 1173130,
@@ -3850,7 +3964,7 @@
       ],
       "posted_at": "2026-11-25T08:54:02",
       "first_seen_at": "2026-11-25T21:59:56.470094",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1172441,
@@ -3907,7 +4021,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:53:12.093556",
-      "last_seen_at": "2026-12-17T19:06:51.171197"
+      "last_seen_at": "2026-12-18T19:06:35.819575"
     },
     {
       "id": 1171328,
@@ -3969,7 +4083,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:34:47.491120",
-      "last_seen_at": "2026-12-17T20:26:13.072736"
+      "last_seen_at": "2026-12-18T20:18:25.240378"
     },
     {
       "id": 1169604,
@@ -4020,7 +4134,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:57:55",
       "first_seen_at": "2026-11-24T22:36:02.129445",
-      "last_seen_at": "2026-12-17T21:14:27.809463"
+      "last_seen_at": "2026-12-18T21:24:29.080433"
     },
     {
       "id": 1165846,
@@ -4076,7 +4190,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T21:51:42.314134",
-      "last_seen_at": "2026-12-17T19:16:44.723371"
+      "last_seen_at": "2026-12-18T19:17:12.189425"
     },
     {
       "id": 1165456,
@@ -4130,7 +4244,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T21:13:38.816195",
-      "last_seen_at": "2026-12-17T19:21:39.176625"
+      "last_seen_at": "2026-12-18T19:23:05.367453"
     },
     {
       "id": 1165081,
@@ -4186,7 +4300,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T20:28:37.529186",
-      "last_seen_at": "2026-12-17T19:06:21.238703"
+      "last_seen_at": "2026-12-18T19:07:24.930812"
     },
     {
       "id": 1166116,
@@ -4242,7 +4356,7 @@
       ],
       "posted_at": "2026-11-23T12:08:23",
       "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1166117,
@@ -4299,7 +4413,7 @@
       ],
       "posted_at": "2026-11-23T11:49:19",
       "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:46:23.429614"
     },
     {
       "id": 1162637,
@@ -4351,7 +4465,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1162636,
@@ -4401,339 +4515,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1157762,
-      "title": "之家-鲤园（筹）-护士(J90806)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/campus/detail?jobAdId=975bbf21-243a-4b9a-b2a0-ee44a41f2f77",
-      "status": "open",
-      "cities": [
-        "泉州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "泉州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "护士/护理",
-      "category_l3": "护士长",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "护理学类",
-        "护理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，护理专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通协调能力"
-      ],
-      "posted_at": "2026-11-19T19:05:35",
-      "first_seen_at": "2026-11-19T22:12:16.308061",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
-    },
-    {
-      "id": 1157884,
-      "title": "神经外科医师(J20318)",
-      "company": "山西太钢医疗有限公司",
-      "brand": "山西太钢医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=884cf4e3-264c-4d61-86c8-4382f855326f",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历为硕士研究生及以上，2026年、2027年应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国家英语四级考试",
-        "住院医师规培证",
-        "医师资格证"
-      ],
-      "posted_at": "2026-11-19T16:09:13",
-      "first_seen_at": "2026-11-19T22:17:57.854737",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
-    },
-    {
-      "id": 1157883,
-      "title": "烧伤外科医师(J20319)",
-      "company": "山西太钢医疗有限公司",
-      "brand": "山西太钢医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=f45eaa70-1e0a-4569-8b80-75a400bfa9e0",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历为硕士研究生及以上，2026年、2027年应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国家英语四级考试",
-        "住院医师规培证",
-        "医师资格证"
-      ],
-      "posted_at": "2026-11-19T16:09:13",
-      "first_seen_at": "2026-11-19T22:17:57.854737",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
-    },
-    {
-      "id": 1157882,
-      "title": "普外科医师(J20320)",
-      "company": "山西太钢医疗有限公司",
-      "brand": "山西太钢医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=6db958c4-6b5e-478d-a92d-95b16d7af024",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历为硕士研究生及以上，2026年、2027年应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国家英语四级考试",
-        "住院医师规培证",
-        "医师资格证"
-      ],
-      "posted_at": "2026-11-19T16:09:13",
-      "first_seen_at": "2026-11-19T22:17:57.854737",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
-    },
-    {
-      "id": 1157881,
-      "title": "重症医学科医师(J20316)",
-      "company": "山西太钢医疗有限公司",
-      "brand": "山西太钢医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=58859feb-7499-4ec7-9b03-a807b0aa76b0",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历为硕士研究生及以上，2026年、2027年应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 8000,
-      "skills": [
-        "国家英语四级考试",
-        "住院医师规培证",
-        "医师资格证"
-      ],
-      "posted_at": "2026-11-19T16:09:13",
-      "first_seen_at": "2026-11-19T22:17:57.854737",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
-    },
-    {
-      "id": 1157880,
-      "title": "骨科医师(J20317)",
-      "company": "山西太钢医疗有限公司",
-      "brand": "山西太钢医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=0973bcff-e04e-4ebc-9028-d715fda5c845",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历为硕士研究生及以上，2026年、2027年应届毕业生；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国家英语四级考试",
-        "住院医师规培证",
-        "医师资格证"
-      ],
-      "posted_at": "2026-11-19T16:09:13",
-      "first_seen_at": "2026-11-19T22:17:57.854737",
-      "last_seen_at": "2026-12-17T20:36:20.092380"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     }
   ]
 }
