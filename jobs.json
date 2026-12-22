@@ -1,7 +1,400 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218707,
+      "title": "眼科医生（视光）（2027年校招）(J21539)",
+      "company": "三六三医院",
+      "brand": "三六三医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=4610c4d9-d65d-4350-83f6-4dd2d519ff91",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "眼科医生",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "眼视光医学"
+      ],
+      "graduation_requirement": "眼科医生（视光）（2027年校招）(J21539)\n2027年8月31日前取得毕业证、学位证、规培证、执业证。",
+      "major_requirement": "眼科学相关专业，视光方向，全日制硕士研究生及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "规培证",
+        "执业证"
+      ],
+      "posted_at": "2026-12-21T08:17:17",
+      "first_seen_at": "2026-12-21T20:48:22.386067",
+      "last_seen_at": "2026-12-21T20:49:14.219387"
+    },
+    {
+      "id": 1218711,
+      "title": "临床药师（2027年校招）(J21542)",
+      "company": "三六三医院",
+      "brand": "三六三医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=88f87b0b-0ada-4888-950c-3c7c4efba63c",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "药剂师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学"
+      ],
+      "graduation_requirement": "临床药师（2027年校招）(J21542)\n2027年8月31日前取得毕业证、学位证、药学资格证、规培证。",
+      "major_requirement": "药学相关专业，须有规培证，全日制硕士研究生及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "规培证",
+        "药学资格证"
+      ],
+      "posted_at": "2026-12-21T08:15:48",
+      "first_seen_at": "2026-12-21T20:48:22.386067",
+      "last_seen_at": "2026-12-21T20:49:22.418255"
+    },
+    {
+      "id": 1218709,
+      "title": "调剂药师（2027年校招）(J21540)",
+      "company": "三六三医院",
+      "brand": "三六三医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=2ad18c81-8c9e-48b0-b312-bc2101a24b10",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "药剂师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学"
+      ],
+      "graduation_requirement": "调剂药师（2027年校招）(J21540)\n2027年8月31日前取得毕业证、学位证、药学资格证。",
+      "major_requirement": "药学相关专业，全日制硕士研究生及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "药学资格证"
+      ],
+      "posted_at": "2026-12-21T08:15:48",
+      "first_seen_at": "2026-12-21T20:48:22.386067",
+      "last_seen_at": "2026-12-21T20:49:14.946495"
+    },
+    {
+      "id": 1218708,
+      "title": "耳鼻咽喉头颈外科技师（2027年校招）(J21538)",
+      "company": "三六三医院",
+      "brand": "三六三医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=7743865c-0fbe-49f3-83ef-10db19a479ee",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "耳鼻喉科医生",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "听力与言语康复学"
+      ],
+      "graduation_requirement": "耳鼻咽喉头颈外科技师（2027年校招）(J21538)\n2027年8月31日前取得毕业证、学位证。",
+      "major_requirement": "听力与言语康复方向，全日制本科及以上学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "1年",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T08:15:48",
+      "first_seen_at": "2026-12-21T20:48:22.386067",
+      "last_seen_at": "2026-12-21T20:49:38.161068"
+    },
+    {
+      "id": 1218713,
+      "title": "医师(J21533)",
+      "company": "马鞍山十七冶医院",
+      "brand": "马鞍山十七冶医院",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=f27b6f58-ecb5-42cb-bfb4-fa89cb95a48c",
+      "status": "open",
+      "cities": [
+        "马鞍山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "马鞍山"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "其他医生职位",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "四证合一"
+      ],
+      "posted_at": "2026-12-21T06:15:05",
+      "first_seen_at": "2026-12-21T20:48:22.386067",
+      "last_seen_at": "2026-12-21T20:49:22.328229"
+    },
+    {
+      "id": 1218827,
+      "title": "医养结合运营管理岗",
+      "company": "中国环球租赁有限公司",
+      "brand": "中国环球租赁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232374276907337870",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "护士/护理",
+      "category_l3": "护士长",
+      "education_min": "master",
+      "years_min": 0.5,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "医学",
+        "临床医学",
+        "护理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生及以上学历，临床护理学、临床医学、医学相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有半年以上医院临床实习经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "医疗专业基础",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T20:57:36.515907"
+    },
+    {
+      "id": 1217281,
+      "title": "医疗康养岗",
+      "company": "中远海运（广州）有限公司",
+      "brand": "中远海运",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232405118295738510",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "全科医生",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "基础医学",
+        "临床医学",
+        "中医学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生及以上学历，临床医学、基础医学、中医学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 14000,
+      "salary_max": 15000,
+      "skills": [
+        "基础医学与临床医学专业知识",
+        "本专业常见病、多发病的诊断、鉴别诊断及规范化治疗流程",
+        "常见急危重症的急救流程与处置要点",
+        "医师资格证书",
+        "医师执业证书",
+        "常见病、多发病诊疗工作",
+        "问诊查体",
+        "病情研判",
+        "医嘱开具",
+        "病历书写",
+        "基础急救技能",
+        "临床思维",
+        "应急处置能力",
+        "医患沟通能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:06:03.131071",
+      "last_seen_at": "2026-12-21T20:38:28.097691"
+    },
     {
       "id": 1216640,
       "title": "研发工程师-新型血管介入钙化治疗",
@@ -62,7 +455,7 @@
       ],
       "posted_at": "2026-12-18T08:39:30",
       "first_seen_at": "2026-12-18T21:37:39.756978",
-      "last_seen_at": "2026-12-20T21:42:50.304801"
+      "last_seen_at": "2026-12-21T21:49:00.833361"
     },
     {
       "id": 1215303,
@@ -114,7 +507,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:18:59.005851",
-      "last_seen_at": "2026-12-20T19:18:59.331311"
+      "last_seen_at": "2026-12-21T19:19:05.644623"
     },
     {
       "id": 1213984,
@@ -167,7 +560,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-20T20:34:27.365820"
+      "last_seen_at": "2026-12-21T19:44:30.890476"
     },
     {
       "id": 1213976,
@@ -221,7 +614,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-20T20:24:18.797005"
+      "last_seen_at": "2026-12-21T19:38:45.497856"
     },
     {
       "id": 1213985,
@@ -274,7 +667,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-20T20:34:27.365820"
+      "last_seen_at": "2026-12-21T19:44:30.890476"
     },
     {
       "id": 1213978,
@@ -327,7 +720,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-20T20:24:18.797005"
+      "last_seen_at": "2026-12-21T19:38:45.497856"
     },
     {
       "id": 1214532,
@@ -379,7 +772,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1214531,
@@ -431,7 +824,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1214530,
@@ -485,7 +878,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1214529,
@@ -539,59 +932,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
-    },
-    {
-      "id": 1214528,
-      "title": "血液内科医师(J21519)",
-      "company": "马鞍山十七冶医院",
-      "brand": "马鞍山十七冶医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=8f4c02f4-6894-4872-88b1-7b21fe10523c",
-      "status": "open",
-      "cities": [
-        "马鞍山"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "安徽",
-          "city": "马鞍山"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "内科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "医师资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-17T07:44:19",
-      "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1209539,
@@ -651,7 +992,7 @@
       ],
       "posted_at": "2026-12-15T03:32:08",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-20T19:24:58.669933"
+      "last_seen_at": "2026-12-21T19:25:07.904450"
     },
     {
       "id": 1209541,
@@ -716,7 +1057,7 @@
       ],
       "posted_at": "2026-12-15T03:07:18",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-20T19:24:58.669933"
+      "last_seen_at": "2026-12-21T19:25:07.904450"
     },
     {
       "id": 1210382,
@@ -773,7 +1114,7 @@
       ],
       "posted_at": "2026-12-15T01:51:51",
       "first_seen_at": "2026-12-15T20:58:20.533539",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1204616,
@@ -824,7 +1165,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:55:00.597955",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1202757,
@@ -890,7 +1231,7 @@
       ],
       "posted_at": "2026-12-10T03:28:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1200642,
@@ -945,7 +1286,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200639,
@@ -998,7 +1339,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200638,
@@ -1050,7 +1391,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200650,
@@ -1106,7 +1447,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200654,
@@ -1159,7 +1500,7 @@
       ],
       "posted_at": "2026-12-09T05:46:55",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1201141,
@@ -1211,7 +1552,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:39:30",
       "first_seen_at": "2026-12-09T21:29:17.525833",
-      "last_seen_at": "2026-12-20T20:51:08.658422"
+      "last_seen_at": "2026-12-21T20:53:08.756352"
     },
     {
       "id": 1200946,
@@ -1258,7 +1599,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1197046,
@@ -1318,14 +1659,14 @@
       ],
       "posted_at": "2026-12-08T08:53:47",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1198270,
       "title": "2027届-临床协调员-揭阳",
       "company": "上海津石医药科技有限公司",
       "brand": "上海津石医药科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QPqOo3pYH7T2zwTRS2nmuzd.png",
       "company_tags": [],
       "url": "https://medkeyclinical1.zhiye.com/intern/detail?jobAdId=d9a18741-6e9b-4c91-95c1-c7193004ccb8",
       "status": "open",
@@ -1373,7 +1714,7 @@
       ],
       "posted_at": "2026-12-08T08:44:21",
       "first_seen_at": "2026-12-08T20:41:23.925916",
-      "last_seen_at": "2026-12-20T22:02:59.811260"
+      "last_seen_at": "2026-12-21T22:04:54.330255"
     },
     {
       "id": 1192870,
@@ -1425,7 +1766,7 @@
       ],
       "posted_at": "2026-12-04T06:00:50",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1192871,
@@ -1477,7 +1818,7 @@
       ],
       "posted_at": "2026-12-04T06:00:06",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1192872,
@@ -1529,7 +1870,7 @@
       ],
       "posted_at": "2026-12-04T05:59:17",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1192873,
@@ -1583,7 +1924,7 @@
       ],
       "posted_at": "2026-12-04T05:58:45",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1192874,
@@ -1635,7 +1976,7 @@
       ],
       "posted_at": "2026-12-04T05:58:01",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1188578,
@@ -1687,7 +2028,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1187041,
@@ -1741,7 +2082,7 @@
       ],
       "posted_at": "2026-12-02T14:57:03",
       "first_seen_at": "2026-12-03T17:16:50.444040",
-      "last_seen_at": "2026-12-20T20:34:27.365820"
+      "last_seen_at": "2026-12-21T19:44:30.890476"
     },
     {
       "id": 1187784,
@@ -1793,7 +2134,7 @@
       ],
       "posted_at": "2026-12-02T09:37:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187785,
@@ -1847,7 +2188,7 @@
       ],
       "posted_at": "2026-12-02T09:36:53",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187786,
@@ -1901,7 +2242,7 @@
       ],
       "posted_at": "2026-12-02T09:36:24",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187792,
@@ -1955,7 +2296,7 @@
       ],
       "posted_at": "2026-12-02T09:35:56",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187793,
@@ -2009,7 +2350,7 @@
       ],
       "posted_at": "2026-12-02T09:35:31",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187809,
@@ -2064,7 +2405,7 @@
       ],
       "posted_at": "2026-12-02T09:05:21",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187810,
@@ -2119,7 +2460,7 @@
       ],
       "posted_at": "2026-12-02T09:02:30",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187811,
@@ -2174,7 +2515,7 @@
       ],
       "posted_at": "2026-12-02T09:00:20",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187812,
@@ -2229,7 +2570,7 @@
       ],
       "posted_at": "2026-12-02T08:56:58",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187813,
@@ -2283,7 +2624,7 @@
       ],
       "posted_at": "2026-12-02T08:54:44",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187816,
@@ -2332,7 +2673,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:33:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187817,
@@ -2381,7 +2722,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:40",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187818,
@@ -2430,14 +2771,14 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:03",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1184835,
       "title": "临床监查员（校招）(J17787)",
       "company": "三生制药",
       "brand": "三生制药",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WL5PN1enWAB4E2kLdBsiZ5.png",
       "company_tags": [
         "listed"
       ],
@@ -2503,7 +2844,7 @@
       ],
       "posted_at": "2026-12-02T05:53:20",
       "first_seen_at": "2026-12-03T16:15:16.567747",
-      "last_seen_at": "2026-12-20T19:18:50.089809"
+      "last_seen_at": "2026-12-21T19:19:01.766152"
     },
     {
       "id": 1189513,
@@ -2561,7 +2902,7 @@
       ],
       "posted_at": "2026-12-02T02:48:08",
       "first_seen_at": "2026-12-03T18:16:49.045104",
-      "last_seen_at": "2026-12-20T21:33:02.356359"
+      "last_seen_at": "2026-12-21T21:38:25.809826"
     },
     {
       "id": 1187819,
@@ -2616,7 +2957,7 @@
       ],
       "posted_at": "2026-12-02T02:26:25",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187820,
@@ -2669,7 +3010,7 @@
       "skills": [],
       "posted_at": "2026-12-02T02:10:38",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187834,
@@ -2720,7 +3061,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187833,
@@ -2771,7 +3112,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187832,
@@ -2822,7 +3163,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187831,
@@ -2873,7 +3214,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187830,
@@ -2924,7 +3265,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187841,
@@ -2975,7 +3316,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187840,
@@ -3028,7 +3369,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187839,
@@ -3079,7 +3420,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187837,
@@ -3136,7 +3477,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1187836,
@@ -3190,7 +3531,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1188507,
@@ -3243,7 +3584,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188506,
@@ -3296,7 +3637,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188505,
@@ -3349,7 +3690,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188504,
@@ -3402,7 +3743,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188503,
@@ -3456,7 +3797,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188354,
@@ -3508,7 +3849,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188329,
@@ -3563,7 +3904,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182790,
@@ -3630,7 +3971,7 @@
       ],
       "posted_at": "2026-11-30T13:13:45",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1182791,
@@ -3708,7 +4049,7 @@
       ],
       "posted_at": "2026-11-30T13:12:21",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1182792,
@@ -3767,7 +4108,7 @@
       ],
       "posted_at": "2026-11-30T13:11:05",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1182789,
@@ -3852,7 +4193,7 @@
       ],
       "posted_at": "2026-11-30T12:24:24",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1172874,
@@ -3905,7 +4246,7 @@
       ],
       "posted_at": "2026-11-25T14:29:06",
       "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-19T19:23:01.725853"
+      "last_seen_at": "2026-12-21T19:23:04.238393"
     },
     {
       "id": 1173130,
@@ -3964,7 +4305,7 @@
       ],
       "posted_at": "2026-11-25T08:54:02",
       "first_seen_at": "2026-11-25T21:59:56.470094",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1172441,
@@ -4021,7 +4362,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:53:12.093556",
-      "last_seen_at": "2026-12-20T19:08:13.057928"
+      "last_seen_at": "2026-12-21T19:06:57.616740"
     },
     {
       "id": 1171328,
@@ -4083,7 +4424,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:34:47.491120",
-      "last_seen_at": "2026-12-20T20:34:16.634746"
+      "last_seen_at": "2026-12-21T19:58:39.310421"
     },
     {
       "id": 1169604,
@@ -4134,7 +4475,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:57:55",
       "first_seen_at": "2026-11-24T22:36:02.129445",
-      "last_seen_at": "2026-12-20T21:26:30.896407"
+      "last_seen_at": "2026-12-21T21:30:35.124056"
     },
     {
       "id": 1165846,
@@ -4190,7 +4531,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T21:51:42.314134",
-      "last_seen_at": "2026-12-20T19:17:09.608762"
+      "last_seen_at": "2026-12-21T19:17:20.346571"
     },
     {
       "id": 1165456,
@@ -4244,7 +4585,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T21:13:38.816195",
-      "last_seen_at": "2026-12-20T19:22:57.327875"
+      "last_seen_at": "2026-12-21T19:23:25.100674"
     },
     {
       "id": 1165081,
@@ -4300,7 +4641,7 @@
       ],
       "posted_at": "2026-11-23T17:30:00",
       "first_seen_at": "2026-11-23T20:28:37.529186",
-      "last_seen_at": "2026-12-20T19:08:26.306105"
+      "last_seen_at": "2026-12-21T19:07:10.902003"
     },
     {
       "id": 1166116,
@@ -4356,7 +4697,7 @@
       ],
       "posted_at": "2026-11-23T12:08:23",
       "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1166117,
@@ -4413,7 +4754,7 @@
       ],
       "posted_at": "2026-11-23T11:49:19",
       "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1162637,
@@ -4465,7 +4806,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162636,
@@ -4515,7 +4856,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
