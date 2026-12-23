@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221409,
+      "title": "校招-血管与肿瘤介入科医生岗(J10296)",
+      "company": "首颐医疗",
+      "brand": "首颐医疗",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PmItOn6iWX4rE9nm2jtdwS.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://syhci.zhiye.com/campus/detail?jobAdId=e709dec7-b25a-4c5f-b6f0-b00419e4de18",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "放射科医生",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "临床医学",
+        "医学影像学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "临床医学，医学影像及相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T06:48:21",
+      "first_seen_at": "2026-12-22T22:18:50.059884",
+      "last_seen_at": "2026-12-22T22:20:11.560626"
+    },
     {
       "id": 1218707,
       "title": "眼科医生（视光）（2027年校招）(J21539)",
@@ -56,7 +108,7 @@
       ],
       "posted_at": "2026-12-21T08:17:17",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-21T20:49:14.219387"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1218711,
@@ -112,7 +164,7 @@
       ],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-21T20:49:22.418255"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1218709,
@@ -167,7 +219,7 @@
       ],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-21T20:49:14.946495"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1218708,
@@ -220,7 +272,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-21T20:49:38.161068"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1218713,
@@ -271,7 +323,7 @@
       ],
       "posted_at": "2026-12-21T06:15:05",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-21T20:49:22.328229"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1218827,
@@ -325,14 +377,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T20:57:36.515907"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217281,
       "title": "医疗康养岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -393,14 +445,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:38:28.097691"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1216640,
       "title": "研发工程师-新型血管介入钙化治疗",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -455,7 +507,7 @@
       ],
       "posted_at": "2026-12-18T08:39:30",
       "first_seen_at": "2026-12-18T21:37:39.756978",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1215303,
@@ -507,14 +559,14 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:18:59.005851",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1213984,
       "title": "临床协调专员（济南）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -560,14 +612,14 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1213976,
       "title": "临床协调专员（济南）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -614,14 +666,14 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1213985,
       "title": "临床协调专员（天津）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -667,14 +719,14 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1213978,
       "title": "临床协调专员（天津）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -720,7 +772,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1214532,
@@ -772,7 +824,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1214531,
@@ -824,7 +876,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1214530,
@@ -878,7 +930,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1214529,
@@ -932,14 +984,14 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1209539,
       "title": "27校招-医学经理",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -992,14 +1044,14 @@
       ],
       "posted_at": "2026-12-15T03:32:08",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1209541,
       "title": "27校招-生物统计师",
       "company": "特宝生物",
       "brand": "特宝生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Bn1pN387K3GF32F124lIr.png",
       "company_tags": [
         "listed"
       ],
@@ -1057,7 +1109,7 @@
       ],
       "posted_at": "2026-12-15T03:07:18",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-21T19:25:07.904450"
+      "last_seen_at": "2026-12-22T19:53:02.935566"
     },
     {
       "id": 1210382,
@@ -1114,14 +1166,14 @@
       ],
       "posted_at": "2026-12-15T01:51:51",
       "first_seen_at": "2026-12-15T20:58:20.533539",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1204616,
       "title": "Quality & Regulatory Leadership Program",
       "company": "GE HEALTHCARE",
       "brand": "GE HEALTHCARE",
-      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/r6hxC2sO32C1cMh7o4748NA.png",
       "company_tags": [
         "foreign"
       ],
@@ -1165,14 +1217,14 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:55:00.597955",
-      "last_seen_at": "2026-12-21T19:51:24.611171"
+      "last_seen_at": "2026-12-22T20:03:20.538859"
     },
     {
       "id": 1202757,
       "title": "中心实验室项目管理专员",
       "company": "北京高博医疗科技集团有限公司",
       "brand": "北京高博医疗科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/D3RzZ1rRLTh4FVCal1u1fV8.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kJvXz2PCUZHqHicN2n8U3U.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230789622014149771",
       "status": "open",
@@ -1231,14 +1283,14 @@
       ],
       "posted_at": "2026-12-10T03:28:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1200642,
       "title": "2027功能检查医师/技师岗（编外）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=586a775c-db5e-4b84-812d-112f3c4a901b",
       "status": "open",
@@ -1286,14 +1338,14 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1200639,
       "title": "2027影像放射技师岗（编外）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=956a12ab-b08d-4817-8e81-587d781222c4",
       "status": "open",
@@ -1339,14 +1391,14 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1200638,
       "title": "2027心理技师岗（编外）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=4b0ed26d-a048-4d39-a854-3e0c148ba22b",
       "status": "open",
@@ -1391,14 +1443,14 @@
       "skills": [],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1200650,
       "title": "2027精神心理疾病国家临床医学研究中心办公室科研岗（编内）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=fb43d115-07f4-4cc3-8dd8-dc2e18d406e8",
       "status": "open",
@@ -1447,14 +1499,14 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1200654,
       "title": "2027临床护理岗（编外）",
       "company": "首都医科大学附属北京安定医院",
       "brand": "首都医科大学附属北京安定医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wn3wh4zquL73Ga08W1PQaSQ.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4gvx4V4ah6l81MQFVt3gWPiW.jpg",
       "company_tags": [],
       "url": "https://bjad.zhiye.com/social/detail?jobAdId=b972c738-9ac9-43b7-8d01-1f623cda9b70",
       "status": "open",
@@ -1500,14 +1552,14 @@
       ],
       "posted_at": "2026-12-09T05:46:55",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-21T20:07:00.722698"
+      "last_seen_at": "2026-12-22T20:22:54.709747"
     },
     {
       "id": 1201141,
       "title": "管培生（医药学方向）",
       "company": "都正生物",
       "brand": "都正生物",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/FUkxQ3ro8qiXojCaNYElV.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ix0AX11GZ973ICz4d3XIHV5.png",
       "company_tags": [
         "unicorn"
       ],
@@ -1552,7 +1604,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:39:30",
       "first_seen_at": "2026-12-09T21:29:17.525833",
-      "last_seen_at": "2026-12-21T20:53:08.756352"
+      "last_seen_at": "2026-12-22T21:07:14.333552"
     },
     {
       "id": 1200946,
@@ -1599,14 +1651,14 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1197046,
       "title": "2027届-硕士-医学写作助理（器械）-北京",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -1659,7 +1711,7 @@
       ],
       "posted_at": "2026-12-08T08:53:47",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1198270,
@@ -1714,7 +1766,7 @@
       ],
       "posted_at": "2026-12-08T08:44:21",
       "first_seen_at": "2026-12-08T20:41:23.925916",
-      "last_seen_at": "2026-12-21T22:04:54.330255"
+      "last_seen_at": "2026-12-22T22:04:46.147224"
     },
     {
       "id": 1192870,
@@ -1766,7 +1818,7 @@
       ],
       "posted_at": "2026-12-04T06:00:50",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1192871,
@@ -1818,7 +1870,7 @@
       ],
       "posted_at": "2026-12-04T06:00:06",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1192872,
@@ -1870,7 +1922,7 @@
       ],
       "posted_at": "2026-12-04T05:59:17",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1192873,
@@ -1924,7 +1976,7 @@
       ],
       "posted_at": "2026-12-04T05:58:45",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1192874,
@@ -1976,14 +2028,14 @@
       ],
       "posted_at": "2026-12-04T05:58:01",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1188578,
       "title": "博士后（大健康）（再生医学团队）",
       "company": "浙江大学绍兴研究院",
       "brand": "浙江大学绍兴研究院",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3i4otSXoSko2PULBO49hH5Q.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229766128606380671",
       "status": "open",
@@ -2028,14 +2080,14 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1187041,
       "title": "临床协调专员/患者招募（辽宁）",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -2082,7 +2134,7 @@
       ],
       "posted_at": "2026-12-02T14:57:03",
       "first_seen_at": "2026-12-03T17:16:50.444040",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1187784,
@@ -2134,7 +2186,7 @@
       ],
       "posted_at": "2026-12-02T09:37:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187785,
@@ -2188,7 +2240,7 @@
       ],
       "posted_at": "2026-12-02T09:36:53",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187786,
@@ -2242,7 +2294,7 @@
       ],
       "posted_at": "2026-12-02T09:36:24",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187792,
@@ -2296,7 +2348,7 @@
       ],
       "posted_at": "2026-12-02T09:35:56",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187793,
@@ -2350,7 +2402,7 @@
       ],
       "posted_at": "2026-12-02T09:35:31",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187809,
@@ -2405,7 +2457,7 @@
       ],
       "posted_at": "2026-12-02T09:05:21",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187810,
@@ -2460,7 +2512,7 @@
       ],
       "posted_at": "2026-12-02T09:02:30",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187811,
@@ -2515,7 +2567,7 @@
       ],
       "posted_at": "2026-12-02T09:00:20",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187812,
@@ -2570,7 +2622,7 @@
       ],
       "posted_at": "2026-12-02T08:56:58",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187813,
@@ -2624,7 +2676,7 @@
       ],
       "posted_at": "2026-12-02T08:54:44",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187816,
@@ -2673,7 +2725,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:33:15",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187817,
@@ -2722,7 +2774,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:40",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187818,
@@ -2771,7 +2823,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:32:03",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1184835,
@@ -2844,14 +2896,14 @@
       ],
       "posted_at": "2026-12-02T05:53:20",
       "first_seen_at": "2026-12-03T16:15:16.567747",
-      "last_seen_at": "2026-12-21T19:19:01.766152"
+      "last_seen_at": "2026-12-22T19:46:16.372659"
     },
     {
       "id": 1189513,
       "title": "医学管培生",
       "company": "爱美客",
       "brand": "爱美客",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vW0qs1LI7DK3OLUwyu0tNc.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4ybJPN2BxVb42e6dAup0SXO.png",
       "company_tags": [
         "listed"
       ],
@@ -2902,7 +2954,7 @@
       ],
       "posted_at": "2026-12-02T02:48:08",
       "first_seen_at": "2026-12-03T18:16:49.045104",
-      "last_seen_at": "2026-12-21T21:38:25.809826"
+      "last_seen_at": "2026-12-22T21:32:25.068235"
     },
     {
       "id": 1187819,
@@ -2957,7 +3009,7 @@
       ],
       "posted_at": "2026-12-02T02:26:25",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187820,
@@ -3010,7 +3062,7 @@
       "skills": [],
       "posted_at": "2026-12-02T02:10:38",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187834,
@@ -3061,7 +3113,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187833,
@@ -3112,7 +3164,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187832,
@@ -3163,7 +3215,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187831,
@@ -3214,7 +3266,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187830,
@@ -3265,7 +3317,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:22",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187841,
@@ -3316,7 +3368,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187840,
@@ -3369,7 +3421,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187839,
@@ -3420,7 +3472,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187837,
@@ -3477,7 +3529,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1187836,
@@ -3531,7 +3583,7 @@
       ],
       "posted_at": "2026-12-02T01:32:26",
       "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1188507,
@@ -3584,7 +3636,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188506,
@@ -3637,7 +3689,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188505,
@@ -3690,7 +3742,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188504,
@@ -3743,7 +3795,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188503,
@@ -3797,7 +3849,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188354,
@@ -3849,7 +3901,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188329,
@@ -3904,14 +3956,14 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1182790,
       "title": "2027届-博士-模型构建高级专员（定量药理）-北京/南京",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -3971,14 +4023,14 @@
       ],
       "posted_at": "2026-11-30T13:13:45",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1182791,
       "title": "2027届-博士-生物统计师-西安/上海/郑州/南京等",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -4049,14 +4101,14 @@
       ],
       "posted_at": "2026-11-30T13:12:21",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1182792,
       "title": "2027届-博士-医疗器械检测专员-宁波",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -4108,14 +4160,14 @@
       ],
       "posted_at": "2026-11-30T13:11:05",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1182789,
       "title": "2027届-博士-医学写作专员（全国）",
       "company": "康龙化成（成都）临床研究服务有限公司",
       "brand": "康龙化成临床研究服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3TSwl9ByUUa3VHFjr31EYi6.png",
       "company_tags": [
         "listed"
       ],
@@ -4193,14 +4245,14 @@
       ],
       "posted_at": "2026-11-30T12:24:24",
       "first_seen_at": "2026-11-30T21:13:06.701391",
-      "last_seen_at": "2026-12-21T20:23:16.617683"
+      "last_seen_at": "2026-12-22T20:17:52.920829"
     },
     {
       "id": 1172874,
       "title": "药理临床研究岗",
       "company": "广州白云山中一药业有限公司",
       "brand": "广州白云山中一药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/yHmDJ3X7SUB2kD9Zf33n7lY.png",
       "company_tags": [
         "soe"
       ],
@@ -4246,7 +4298,7 @@
       ],
       "posted_at": "2026-11-25T14:29:06",
       "first_seen_at": "2026-11-25T21:29:35.111574",
-      "last_seen_at": "2026-12-21T19:23:04.238393"
+      "last_seen_at": "2026-12-22T19:23:04.280368"
     },
     {
       "id": 1173130,
@@ -4305,7 +4357,7 @@
       ],
       "posted_at": "2026-11-25T08:54:02",
       "first_seen_at": "2026-11-25T21:59:56.470094",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
+      "last_seen_at": "2026-12-22T21:02:24.510601"
     },
     {
       "id": 1172441,
@@ -4362,7 +4414,7 @@
       "skills": [],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:53:12.093556",
-      "last_seen_at": "2026-12-21T19:06:57.616740"
+      "last_seen_at": "2026-12-22T19:06:41.941199"
     },
     {
       "id": 1171328,
@@ -4424,7 +4476,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:34:47.491120",
-      "last_seen_at": "2026-12-21T19:58:39.310421"
+      "last_seen_at": "2026-12-22T20:12:28.546690"
     },
     {
       "id": 1169604,
@@ -4475,388 +4527,7 @@
       "skills": [],
       "posted_at": "2026-11-24T09:57:55",
       "first_seen_at": "2026-11-24T22:36:02.129445",
-      "last_seen_at": "2026-12-21T21:30:35.124056"
-    },
-    {
-      "id": 1165846,
-      "title": "放射科技师",
-      "company": "柳州长虹航天技术有限公司",
-      "brand": "柳州长虹航天技术",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228361833113717918",
-      "status": "open",
-      "cities": [
-        "柳州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "柳州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "放射科医生",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "医学影像技术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "医学影像技术专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "医学影像技师证",
-        "心电图",
-        "彩超",
-        "DR"
-      ],
-      "posted_at": "2026-11-23T17:30:00",
-      "first_seen_at": "2026-11-23T21:51:42.314134",
-      "last_seen_at": "2026-12-21T19:17:20.346571"
-    },
-    {
-      "id": 1165456,
-      "title": "放射科技师",
-      "company": "柳州长虹航天技术有限公司",
-      "brand": "柳州长虹航天技术",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228361833113717918",
-      "status": "open",
-      "cities": [
-        "柳州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "柳州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "放射科医生",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "医学影像技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "大学本科学历，医学影像技术专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "医学影像技师证",
-        "心电图",
-        "彩超",
-        "DR"
-      ],
-      "posted_at": "2026-11-23T17:30:00",
-      "first_seen_at": "2026-11-23T21:13:38.816195",
-      "last_seen_at": "2026-12-21T19:23:25.100674"
-    },
-    {
-      "id": 1165081,
-      "title": "放射科技师",
-      "company": "柳州长虹航天技术有限公司",
-      "brand": "柳州长虹航天技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228361833113717918",
-      "status": "open",
-      "cities": [
-        "柳州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "柳州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "放射科医生",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "医学影像技术"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大学本科学历，医学影像技术专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "医学影像技师证",
-        "心电图",
-        "彩超",
-        "DR"
-      ],
-      "posted_at": "2026-11-23T17:30:00",
-      "first_seen_at": "2026-11-23T20:28:37.529186",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
-    },
-    {
-      "id": 1166116,
-      "title": "2027-耳鼻喉医师岗(J21425)",
-      "company": "航天中心医院",
-      "brand": "航天中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=07599e0c-36bc-4144-a46f-92787a660ff7",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "耳鼻喉科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "2027-耳鼻喉医师岗(J21425)\n2027年应届毕业生，硕士研究生及以上学历；",
-      "major_requirement": "耳鼻咽喉科学相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "已规培",
-        "科研能力"
-      ],
-      "posted_at": "2026-11-23T12:08:23",
-      "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
-    },
-    {
-      "id": 1166117,
-      "title": "2027-临床药理室研究岗(J21384)",
-      "company": "航天中心医院",
-      "brand": "航天中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=7b22ffb1-c02f-4227-9f5d-7f9589a9f32c",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "临床试验",
-      "category_l3": "临床协调员",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "药学类"
-      ],
-      "graduation_requirement": "2027-临床药理室研究岗(J21384)\n2027届应届硕士研究生及以上；",
-      "major_requirement": "专业为：药学类、临床药理学、流行病与卫生统计学等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "GCP",
-        "药物临床试验基本流程",
-        "英文文献及指导原则阅读"
-      ],
-      "posted_at": "2026-11-23T11:49:19",
-      "first_seen_at": "2026-11-23T22:07:24.002905",
-      "last_seen_at": "2026-12-21T20:48:22.386067"
-    },
-    {
-      "id": 1162637,
-      "title": "影像医生",
-      "company": "南昌红谷滩普瑞眼科医院有限责任公司",
-      "brand": "南昌红谷滩普瑞眼科医院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256608042355870",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "彩超及DR仪器",
-        "影像科常见病多发病的诊断",
-        "彩超及DR操作资质",
-        "影像科执业医师及以上资格"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1162636,
-      "title": "眼科医生",
-      "company": "南昌红谷滩普瑞眼科医院有限责任公司",
-      "brand": "南昌红谷滩普瑞眼科医院",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=228256608327568542",
-      "status": "open",
-      "cities": [
-        "南昌"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": "南昌"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "眼科医生",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "临床医学类",
-        "临床医学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士以上学历，临床专业毕业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 8000,
-      "skills": [],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T21:30:35.854408"
     }
   ]
 }
