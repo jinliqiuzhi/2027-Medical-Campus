@@ -1,8 +1,8 @@
 # 2027 医疗临床校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），兼顾 2026 届春招补录与 2027 届校招，共 **81** 个，每天自动更新。
+最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），兼顾 2026 届春招补录与 2027 届校招，共 **76** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>81</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">锦鲤求职 · 医疗临床校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>76</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">锦鲤求职 · 医疗临床校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">
@@ -30,10 +30,10 @@
 
 ## 目录
 
-- [医生/医技](#医生医技)（51）
-- [临床试验](#临床试验)（19）
-- [护士/护理](#护士护理)（6）
-- [医疗器械](#医疗器械)（5）
+- [医生/医技](#医生医技)（50）
+- [临床试验](#临床试验)（17）
+- [护士/护理](#护士护理)（5）
+- [医疗器械](#医疗器械)（4）
 
 ## 医生/医技
 
@@ -89,7 +89,6 @@
 | ↳ | **[妇科医生岗](https://jinliqiuzhi.com/jobs/1188503.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
 | **河北省人民医院** | **[硕博毕业生（医师/技师/药师/科研岗）](https://jinliqiuzhi.com/jobs/1188354.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 石家庄 | 2026-12-01 | — |
 | **开滦** | **[临床医师](https://jinliqiuzhi.com/jobs/1188329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 唐山 | 2026-12-01 | — |
-| **葫芦岛宝石花医院** | **[临床内科医师(J21428)](https://jinliqiuzhi.com/jobs/1173130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 葫芦岛 | 2026-11-25 | — |
 
 ## 临床试验
 
@@ -112,15 +111,12 @@
 | **爱美客** | **[医学管培生](https://jinliqiuzhi.com/jobs/1189513.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京 | 2026-12-02 | — |
 | **康龙化成临床研究服务** | **[2027届-博士-模型构建高级专员（定量药理）-北京/南京](https://jinliqiuzhi.com/jobs/1182790.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京、南京 | 2026-11-30 | — |
 | ↳ | **[2027届-博士-生物统计师-西安/上海/郑州/南京等](https://jinliqiuzhi.com/jobs/1182791.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 西安、上海、郑州 | 2026-11-30 | — |
-| **广州白云山中一药业** | **[药理临床研究岗](https://jinliqiuzhi.com/jobs/1172874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 广州 | 2026-11-25 | — |
-| **Thermo Fisher Scientific** | **[FSP Trainee CRA](https://jinliqiuzhi.com/jobs/1171328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京 | 2026-11-25 | — |
 
 ## 护士/护理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **中国环球租赁** | **[医养结合运营管理岗](https://jinliqiuzhi.com/jobs/1218827.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-21 | — |
-| **国投健康医养产业发展** | **[照护师](https://jinliqiuzhi.com/jobs/1215303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 葫芦岛 | 2026-12-18 | — |
 | **首都医科大学附属北京安定医院** | **[2027临床护理岗（编外）](https://jinliqiuzhi.com/jobs/1200654.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-09 | — |
 | **通用医疗西安医院** | **[临床护士(J21469)](https://jinliqiuzhi.com/jobs/1187816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 西安 | 2026-12-02 | — |
 | **航天中心医院** | **[2027-护理岗2(J21417)](https://jinliqiuzhi.com/jobs/1187820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-02 | — |
@@ -134,7 +130,6 @@
 | **GE HEALTHCARE** | **[Quality & Regulatory Leadership Program](https://jinliqiuzhi.com/jobs/1204616.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 无锡 | 2026-12-11 | — |
 | **浙江大学绍兴研究院** | **[博士后（大健康）（再生医学团队）](https://jinliqiuzhi.com/jobs/1188578.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 绍兴 | 2026-12-03 | — |
 | **康龙化成临床研究服务** | **[2027届-博士-医疗器械检测专员-宁波](https://jinliqiuzhi.com/jobs/1182792.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 宁波 | 2026-11-30 | — |
-| **华润新康医疗科技** | **[华润医疗器械管培生](https://jinliqiuzhi.com/jobs/1172441.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 北京 | 2026-11-25 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
