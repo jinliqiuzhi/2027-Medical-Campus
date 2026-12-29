@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），兼顾 2026 届春招补录与 2027 届校招，共 **76** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -39,6 +39,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **湖北航天医院** | **[眼科医师(J21549)](https://jinliqiuzhi.com/jobs/1228718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 孝感 | 2026-12-28 | — |
 | **首颐医疗** | **[校招-血管与肿瘤介入科医生岗(J10296)](https://jinliqiuzhi.com/jobs/1221409.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 北京 | 2026-12-22 | — |
 | **三六三医院** | **[眼科医生（视光）（2027年校招）(J21539)](https://jinliqiuzhi.com/jobs/1218707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-21 | — |
 | ↳ | **[临床药师（2027年校招）(J21542)](https://jinliqiuzhi.com/jobs/1218711.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-21 | — |
@@ -82,13 +83,12 @@
 | ↳ | **[普内科医生(J21403)](https://jinliqiuzhi.com/jobs/1187839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
 | ↳ | **[临床心理中心医师(J21401)](https://jinliqiuzhi.com/jobs/1187837.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
 | ↳ | **[神经外科医生(J21400)](https://jinliqiuzhi.com/jobs/1187836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
-| **秦皇岛市第一医院** | **[烧伤整形外科医生岗](https://jinliqiuzhi.com/jobs/1188507.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
-| ↳ | **[手足外科医生岗](https://jinliqiuzhi.com/jobs/1188506.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
-| ↳ | **[小儿骨科医生岗](https://jinliqiuzhi.com/jobs/1188505.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
-| ↳ | **[小儿外科医生岗](https://jinliqiuzhi.com/jobs/1188504.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
-| ↳ | **[妇科医生岗](https://jinliqiuzhi.com/jobs/1188503.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
-| **河北省人民医院** | **[硕博毕业生（医师/技师/药师/科研岗）](https://jinliqiuzhi.com/jobs/1188354.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 石家庄 | 2026-12-01 | — |
 | **开滦** | **[临床医师](https://jinliqiuzhi.com/jobs/1188329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 唐山 | 2026-12-01 | — |
+| **秦皇岛市第一医院** | **[临床医生专技岗（博士）](https://jinliqiuzhi.com/jobs/1188326.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
+| ↳ | **[心血管内科医生岗](https://jinliqiuzhi.com/jobs/1188325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
+| ↳ | **[神经内科医生岗](https://jinliqiuzhi.com/jobs/1188324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
+| ↳ | **[普通外科医生岗](https://jinliqiuzhi.com/jobs/1188323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
+| ↳ | **[胸外科医生岗](https://jinliqiuzhi.com/jobs/1188322.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 秦皇岛 | 2026-12-01 | — |
 
 ## 临床试验
 
