@@ -1,8 +1,8 @@
 # 2027 医疗临床校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），兼顾 2026 届春招补录与 2027 届校招，共 **67** 个，每天自动更新。
+最近 30 天企业官网新发布的医疗临床方向的校招岗位（含医生/医技、临床试验、护理与医疗器械岗位），兼顾 2026 届春招补录与 2027 届校招，共 **39** 个，每天自动更新。
 
-最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>67</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">锦鲤求职 · 医疗临床校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>39</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">锦鲤求职 · 医疗临床校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/biopharma.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_medical_campus">
@@ -30,10 +30,10 @@
 
 ## 目录
 
-- [医生/医技](#医生医技)（44）
-- [临床试验](#临床试验)（15）
-- [护士/护理](#护士护理)（5）
-- [医疗器械](#医疗器械)（3）
+- [医生/医技](#医生医技)（21）
+- [临床试验](#临床试验)（12）
+- [护士/护理](#护士护理)（4）
+- [医疗器械](#医疗器械)（2）
 
 ## 医生/医技
 
@@ -55,34 +55,11 @@
 | **首都医科大学附属北京安定医院** | **[2027功能检查医师/技师岗（编外）](https://jinliqiuzhi.com/jobs/1200642.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 北京 | 2026-12-09 | — |
 | ↳ | **[2027影像放射技师岗（编外）](https://jinliqiuzhi.com/jobs/1200639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 北京 | 2026-12-09 | — |
 | ↳ | **[2027心理技师岗（编外）](https://jinliqiuzhi.com/jobs/1200638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 北京 | 2026-12-09 | — |
-| **甘肃省康复中心** | **[康复医师（康复医学与理疗学）](https://jinliqiuzhi.com/jobs/1200946.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 兰州 | 2026-12-09 | — |
 | **鞍钢集团公司总医院** | **[心内科医师(J21430)](https://jinliqiuzhi.com/jobs/1192870.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 鞍山 | 2026-12-04 | — |
 | ↳ | **[肾内科医师(J21431)](https://jinliqiuzhi.com/jobs/1192871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 鞍山 | 2026-12-04 | — |
 | ↳ | **[神经内科医师(J21434)](https://jinliqiuzhi.com/jobs/1192872.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 鞍山 | 2026-12-04 | — |
 | ↳ | **[内分泌科医师(J21435)](https://jinliqiuzhi.com/jobs/1192873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 鞍山 | 2026-12-04 | — |
 | ↳ | **[消化内科医生(J21437)](https://jinliqiuzhi.com/jobs/1192874.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 鞍山 | 2026-12-04 | — |
-| **贵航贵阳医院** | **[麻醉手术部医师(J21325)](https://jinliqiuzhi.com/jobs/1187784.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 贵阳 | 2026-12-02 | — |
-| ↳ | **[急诊科医师(J21324)](https://jinliqiuzhi.com/jobs/1187785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 贵阳 | 2026-12-02 | — |
-| ↳ | **[肝胆胰外科医师(J21323)](https://jinliqiuzhi.com/jobs/1187786.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 贵阳 | 2026-12-02 | — |
-| ↳ | **[耳鼻喉科医师(J21322)](https://jinliqiuzhi.com/jobs/1187792.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 贵阳 | 2026-12-02 | — |
-| ↳ | **[超声医学科医师(J21321)](https://jinliqiuzhi.com/jobs/1187793.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 贵阳 | 2026-12-02 | — |
-| **内蒙古航天医院** | **[肾脏内科医师(J21025)](https://jinliqiuzhi.com/jobs/1187809.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 呼和浩特 | 2026-12-02 | — |
-| ↳ | **[心内科医师(J21024)](https://jinliqiuzhi.com/jobs/1187810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 呼和浩特 | 2026-12-02 | — |
-| ↳ | **[麻醉医师(J21027)](https://jinliqiuzhi.com/jobs/1187811.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 呼和浩特 | 2026-12-02 | — |
-| ↳ | **[重症医学医师(J21026)](https://jinliqiuzhi.com/jobs/1187812.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 呼和浩特 | 2026-12-02 | — |
-| ↳ | **[康复医师(J21030)](https://jinliqiuzhi.com/jobs/1187813.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 呼和浩特 | 2026-12-02 | — |
-| **通用医疗西安医院** | **[临床医生(J21470)](https://jinliqiuzhi.com/jobs/1187817.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 西安 | 2026-12-02 | — |
-| ↳ | **[超声医生(J21471)](https://jinliqiuzhi.com/jobs/1187818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 西安 | 2026-12-02 | — |
-| **沈阳航天医院** | **[临床医生（2027校招）(J20474)](https://jinliqiuzhi.com/jobs/1187819.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 沈阳 | 2026-12-02 | — |
-| **中铁十二局集团有限公司中心医院** | **[医师(J21465)](https://jinliqiuzhi.com/jobs/1187833.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 太原 | 2026-12-02 | — |
-| ↳ | **[医师(J21466)](https://jinliqiuzhi.com/jobs/1187832.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 太原 | 2026-12-02 | — |
-| ↳ | **[医师(J21464)](https://jinliqiuzhi.com/jobs/1187831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 太原 | 2026-12-02 | — |
-| ↳ | **[医师(J21463)](https://jinliqiuzhi.com/jobs/1187830.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 太原 | 2026-12-02 | — |
-| **四川宝石花医院** | **[急诊科医生(J21405)](https://jinliqiuzhi.com/jobs/1187841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
-| ↳ | **[疼痛科医生(J21404)](https://jinliqiuzhi.com/jobs/1187840.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
-| ↳ | **[普内科医生(J21403)](https://jinliqiuzhi.com/jobs/1187839.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
-| ↳ | **[临床心理中心医师(J21401)](https://jinliqiuzhi.com/jobs/1187837.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
-| ↳ | **[神经外科医生(J21400)](https://jinliqiuzhi.com/jobs/1187836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%94%9F%2F%E5%8C%BB%E6%8A%80)** | 成都 | 2026-12-02 | — |
 
 ## 临床试验
 
@@ -100,19 +77,15 @@
 | **都正生物** | **[管培生（医药学方向）](https://jinliqiuzhi.com/jobs/1201141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 长沙 | 2026-12-09 | — |
 | **康龙化成临床研究服务** | **[2027届-硕士-医学写作助理（器械）-北京](https://jinliqiuzhi.com/jobs/1197046.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京 | 2026-12-08 | — |
 | **上海津石医药科技** | **[2027届-临床协调员-揭阳](https://jinliqiuzhi.com/jobs/1198270.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 揭阳 | 2026-12-08 | — |
-| **恒瑞医药** | **[临床协调专员/患者招募（辽宁）](https://jinliqiuzhi.com/jobs/1187041.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | — | 2026-12-02 | — |
-| **三生制药** | **[临床监查员（校招）(J17787)](https://jinliqiuzhi.com/jobs/1184835.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京、广州、南京 | 2026-12-02 | — |
-| **爱美客** | **[医学管培生](https://jinliqiuzhi.com/jobs/1189513.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C)** | 北京 | 2026-12-02 | — |
 
 ## 护士/护理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **国药同煤医疗健康产业** | **[国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场](https://jinliqiuzhi.com/jobs/1233348.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 大同 | 2026-12-31 | — |
+| ↳ | **[国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场](https://jinliqiuzhi.com/jobs/1233317.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 大同 | 2026-12-31 | — |
 | **中国环球租赁** | **[医养结合运营管理岗](https://jinliqiuzhi.com/jobs/1218827.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-21 | — |
 | **首都医科大学附属北京安定医院** | **[2027临床护理岗（编外）](https://jinliqiuzhi.com/jobs/1200654.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-09 | — |
-| **通用医疗西安医院** | **[临床护士(J21469)](https://jinliqiuzhi.com/jobs/1187816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 西安 | 2026-12-02 | — |
-| **航天中心医院** | **[2027-护理岗2(J21417)](https://jinliqiuzhi.com/jobs/1187820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 北京 | 2026-12-02 | — |
-| **中铁十二局集团有限公司中心医院** | **[护理(J21467)](https://jinliqiuzhi.com/jobs/1187834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E6%8A%A4%E5%A3%AB%2F%E6%8A%A4%E7%90%86)** | 太原 | 2026-12-02 | — |
 
 ## 医疗器械
 
@@ -120,7 +93,6 @@
 |---|---|---|---|---|
 | **北芯生命** | **[研发工程师-新型血管介入钙化治疗](https://jinliqiuzhi.com/jobs/1216640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 深圳 | 2026-12-18 | — |
 | **GE HEALTHCARE** | **[Quality & Regulatory Leadership Program](https://jinliqiuzhi.com/jobs/1204616.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 无锡 | 2026-12-11 | — |
-| **浙江大学绍兴研究院** | **[博士后（大健康）（再生医学团队）](https://jinliqiuzhi.com/jobs/1188578.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_medical_campus&utm_content=%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0)** | 绍兴 | 2026-12-03 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 

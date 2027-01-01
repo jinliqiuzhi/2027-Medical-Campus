@@ -1,7 +1,119 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1233348,
+      "title": "国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场",
+      "company": "国药同煤（大同）医疗健康产业有限公司",
+      "brand": "国药同煤医疗健康产业",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233822417221323482",
+      "status": "open",
+      "cities": [
+        "大同"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "大同"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "护士/护理",
+      "category_l3": "护士",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "护理学类",
+        "护理学"
+      ],
+      "graduation_requirement": "国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场",
+      "major_requirement": null,
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 1000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-31T01:37:01",
+      "first_seen_at": "2026-12-31T19:31:23.749174",
+      "last_seen_at": "2026-12-31T19:49:35.971083"
+    },
+    {
+      "id": 1233317,
+      "title": "国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场",
+      "company": "国药同煤（大同）医疗健康产业有限公司",
+      "brand": "国药同煤医疗健康产业",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233822417221323482",
+      "status": "open",
+      "cities": [
+        "大同"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "大同"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "护士/护理",
+      "category_l3": "护士",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "护理学类"
+      ],
+      "graduation_requirement": "国药同煤公司（国泰人力劳务派遣护理岗位）2026届大同大学专场",
+      "major_requirement": "护理学类",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 1000,
+      "salary_max": 10000,
+      "skills": [
+        "病情观察",
+        "基础及专科护理",
+        "各项治疗操作",
+        "护理记录",
+        "健康宣教",
+        "院感防控",
+        "药品及抢救设备管理",
+        "医患沟通"
+      ],
+      "posted_at": "2026-12-31T01:37:01",
+      "first_seen_at": "2026-12-31T19:28:21.914367",
+      "last_seen_at": "2026-12-31T19:29:48.325007"
+    },
     {
       "id": 1228718,
       "title": "眼科医师(J21549)",
@@ -60,7 +172,7 @@
       ],
       "posted_at": "2026-12-28T01:00:21",
       "first_seen_at": "2026-12-28T21:04:25.551551",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1222480,
@@ -103,7 +215,7 @@
       "skills": [],
       "posted_at": "2026-12-23T02:07:20",
       "first_seen_at": "2026-12-23T20:13:56.179603",
-      "last_seen_at": "2026-12-30T20:19:37.064430"
+      "last_seen_at": "2026-12-31T21:52:10.630689"
     },
     {
       "id": 1221409,
@@ -155,7 +267,7 @@
       "skills": [],
       "posted_at": "2026-12-22T06:48:21",
       "first_seen_at": "2026-12-22T22:18:50.059884",
-      "last_seen_at": "2026-12-30T22:25:44.052691"
+      "last_seen_at": "2026-12-31T22:49:00.924552"
     },
     {
       "id": 1218707,
@@ -211,7 +323,7 @@
       ],
       "posted_at": "2026-12-21T08:17:17",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1218711,
@@ -267,7 +379,7 @@
       ],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1218709,
@@ -322,7 +434,7 @@
       ],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1218708,
@@ -375,7 +487,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:15:48",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1218713,
@@ -426,7 +538,7 @@
       ],
       "posted_at": "2026-12-21T06:15:05",
       "first_seen_at": "2026-12-21T20:48:22.386067",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1218827,
@@ -480,7 +592,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1217281,
@@ -548,7 +660,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-30T19:06:05.010855"
+      "last_seen_at": "2026-12-31T19:08:16.788114"
     },
     {
       "id": 1216640,
@@ -610,7 +722,7 @@
       ],
       "posted_at": "2026-12-18T08:39:30",
       "first_seen_at": "2026-12-18T21:37:39.756978",
-      "last_seen_at": "2026-12-30T21:39:02.939739"
+      "last_seen_at": "2026-12-31T22:05:01.931368"
     },
     {
       "id": 1213984,
@@ -663,7 +775,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-30T19:51:12.456868"
+      "last_seen_at": "2026-12-31T20:43:58.635776"
     },
     {
       "id": 1213976,
@@ -717,7 +829,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:33:30",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-30T19:40:29.403725"
+      "last_seen_at": "2026-12-31T20:23:10.906916"
     },
     {
       "id": 1213985,
@@ -770,7 +882,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:37:53.326138",
-      "last_seen_at": "2026-12-30T19:51:12.456868"
+      "last_seen_at": "2026-12-31T20:43:58.635776"
     },
     {
       "id": 1213978,
@@ -823,7 +935,7 @@
       "skills": [],
       "posted_at": "2026-12-17T09:28:28",
       "first_seen_at": "2026-12-17T19:35:55.981662",
-      "last_seen_at": "2026-12-30T19:40:29.403725"
+      "last_seen_at": "2026-12-31T20:23:10.906916"
     },
     {
       "id": 1214532,
@@ -875,7 +987,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1214531,
@@ -927,7 +1039,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1214530,
@@ -981,7 +1093,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1214529,
@@ -1035,7 +1147,7 @@
       ],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1209539,
@@ -1095,7 +1207,7 @@
       ],
       "posted_at": "2026-12-15T03:32:08",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-30T19:27:10.466047"
+      "last_seen_at": "2026-12-31T19:29:07.805776"
     },
     {
       "id": 1209541,
@@ -1160,7 +1272,7 @@
       ],
       "posted_at": "2026-12-15T03:07:18",
       "first_seen_at": "2026-12-15T19:41:18.145124",
-      "last_seen_at": "2026-12-30T19:27:10.466047"
+      "last_seen_at": "2026-12-31T19:29:07.805776"
     },
     {
       "id": 1210382,
@@ -1217,7 +1329,7 @@
       ],
       "posted_at": "2026-12-15T01:51:51",
       "first_seen_at": "2026-12-15T20:58:20.533539",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1204616,
@@ -1268,7 +1380,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:55:00.597955",
-      "last_seen_at": "2026-12-30T20:29:09.541352"
+      "last_seen_at": "2026-12-31T20:25:28.732970"
     },
     {
       "id": 1202757,
@@ -1334,7 +1446,7 @@
       ],
       "posted_at": "2026-12-10T03:28:22",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1200642,
@@ -1389,7 +1501,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1200639,
@@ -1442,7 +1554,7 @@
       ],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1200638,
@@ -1494,7 +1606,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:49:20",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1200650,
@@ -1550,7 +1662,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1200654,
@@ -1603,7 +1715,7 @@
       ],
       "posted_at": "2026-12-09T05:46:55",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-30T20:01:04.108791"
+      "last_seen_at": "2026-12-31T20:06:10.221443"
     },
     {
       "id": 1201141,
@@ -1655,54 +1767,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:39:30",
       "first_seen_at": "2026-12-09T21:29:17.525833",
-      "last_seen_at": "2026-12-30T20:48:48.056006"
-    },
-    {
-      "id": 1200946,
-      "title": "康复医师（康复医学与理疗学）",
-      "company": "甘肃省康复中心",
-      "brand": "甘肃省康复中心",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=230669672821818292",
-      "status": "open",
-      "cities": [
-        "兰州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "甘肃",
-          "city": "兰州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "康复医学与理疗学",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-08T16:00:00",
-      "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T21:04:58.822536"
     },
     {
       "id": 1197046,
@@ -1762,7 +1827,7 @@
       ],
       "posted_at": "2026-12-08T08:53:47",
       "first_seen_at": "2026-12-08T19:30:03.202904",
-      "last_seen_at": "2026-12-30T20:19:37.064430"
+      "last_seen_at": "2026-12-31T21:52:10.630689"
     },
     {
       "id": 1198270,
@@ -1817,7 +1882,7 @@
       ],
       "posted_at": "2026-12-08T08:44:21",
       "first_seen_at": "2026-12-08T20:41:23.925916",
-      "last_seen_at": "2026-12-30T22:11:09.578422"
+      "last_seen_at": "2026-12-31T22:34:55.351379"
     },
     {
       "id": 1192870,
@@ -1869,7 +1934,7 @@
       ],
       "posted_at": "2026-12-04T06:00:50",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1192871,
@@ -1921,7 +1986,7 @@
       ],
       "posted_at": "2026-12-04T06:00:06",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1192872,
@@ -1973,7 +2038,7 @@
       ],
       "posted_at": "2026-12-04T05:59:17",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1192873,
@@ -2027,7 +2092,7 @@
       ],
       "posted_at": "2026-12-04T05:58:45",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     },
     {
       "id": 1192874,
@@ -2079,1562 +2144,7 @@
       ],
       "posted_at": "2026-12-04T05:58:01",
       "first_seen_at": "2026-12-04T20:33:57.373299",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1188578,
-      "title": "博士后（大健康）（再生医学团队）",
-      "company": "浙江大学绍兴研究院",
-      "brand": "浙江大学绍兴研究院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3i4otSXoSko2PULBO49hH5Q.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229766128606380671",
-      "status": "open",
-      "cities": [
-        "绍兴"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "绍兴"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医疗器械",
-      "category_l3": "医疗器械研发",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "公共事业",
-        "政府/事业单位"
-      ],
-      "majors": [
-        "生物材料"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "高分子化学、生物材料专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 20000,
-      "salary_max": 26000,
-      "skills": [
-        "项目管理能力"
-      ],
-      "posted_at": "2026-12-02T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
-    },
-    {
-      "id": 1187041,
-      "title": "临床协调专员/患者招募（辽宁）",
-      "company": "恒瑞医药",
-      "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hengrui/148744#/job/ff1b2605-d55e-47ff-9e79-7fda9e076d05",
-      "status": "open",
-      "cities": [],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": ""
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "临床试验",
-      "category_l3": "临床协调员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "27届应届生，医药等相关专业",
-      "major_requirement": "27届应届生，医药等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "临床试验中法律法规、公司及部门SOP",
-        "沟通、协调能力"
-      ],
-      "posted_at": "2026-12-02T14:57:03",
-      "first_seen_at": "2026-12-03T17:16:50.444040",
-      "last_seen_at": "2026-12-30T19:51:12.456868"
-    },
-    {
-      "id": 1187784,
-      "title": "麻醉手术部医师(J21325)",
-      "company": "贵航贵阳医院",
-      "brand": "贵航贵阳医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=ce5be307-7cf3-4019-9c72-a758425510cd",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "麻醉科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见病、多发病的病因、发病机理、临床表现",
-        "四证合一"
-      ],
-      "posted_at": "2026-12-02T09:37:15",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187785,
-      "title": "急诊科医师(J21324)",
-      "company": "贵航贵阳医院",
-      "brand": "贵航贵阳医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=4deee227-1212-4187-9416-7acf031cf7fb",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见病、多发病的病因、发病机理、临床表现",
-        "结合症状及病史对患者给予正确诊断",
-        "理疗方案",
-        "四证合一"
-      ],
-      "posted_at": "2026-12-02T09:36:53",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187786,
-      "title": "肝胆胰外科医师(J21323)",
-      "company": "贵航贵阳医院",
-      "brand": "贵航贵阳医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=09add0bb-294d-4d71-846c-9196473b3f57",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见病、多发病的病因、发病机理、临床表现",
-        "结合症状及病史对患者能给予正确诊断",
-        "作出一套合适的理疗方案",
-        "四证合一"
-      ],
-      "posted_at": "2026-12-02T09:36:24",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187792,
-      "title": "耳鼻喉科医师(J21322)",
-      "company": "贵航贵阳医院",
-      "brand": "贵航贵阳医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=ffdb253a-946d-4700-9556-b4fa3ad58318",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "耳鼻喉科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见病、多发病的病因、发病机理、临床表现",
-        "结合症状及病史对患者能给予正确诊断",
-        "作出一套合适的理疗方案",
-        "四证合一"
-      ],
-      "posted_at": "2026-12-02T09:35:56",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187793,
-      "title": "超声医学科医师(J21321)",
-      "company": "贵航贵阳医院",
-      "brand": "贵航贵阳医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=af9978d9-ead7-4378-b28d-87ab22c5ca3c",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "超声科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见病、多发病的病因、发病机理、临床表现",
-        "结合症状及病史对患者能给予正确诊断",
-        "作出一套合适的理疗方案",
-        "四证合一"
-      ],
-      "posted_at": "2026-12-02T09:35:31",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187809,
-      "title": "肾脏内科医师(J21025)",
-      "company": "内蒙古航天医院",
-      "brand": "内蒙古航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=074aaa02-a415-4fc1-bb64-da703b9c3ae6",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "内科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士研究生及以上，内科学（肾脏内科方向）；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相关资格证",
-        "医师资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-02T09:05:21",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187810,
-      "title": "心内科医师(J21024)",
-      "company": "内蒙古航天医院",
-      "brand": "内蒙古航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=62e02988-6d91-4a70-89f8-8a23627d8004",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "内科医生",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "博士研究生，内科学（心血管内科方向）；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相关资格证",
-        "医师资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-02T09:02:30",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187811,
-      "title": "麻醉医师(J21027)",
-      "company": "内蒙古航天医院",
-      "brand": "内蒙古航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=4f56cb7f-4b32-4d7f-847a-6212dc34fd7a",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "麻醉科医生",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "麻醉学"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "硕士研究生及以上，麻醉学专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相关资格证",
-        "医师资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-02T09:00:20",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187812,
-      "title": "重症医学医师(J21026)",
-      "company": "内蒙古航天医院",
-      "brand": "内蒙古航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=4b0b2ce6-c172-48c2-93d3-47f680fb35dd",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "硕士研究生及以上，呼吸专业、重症医学专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相关资格证",
-        "医师资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-02T08:56:58",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187813,
-      "title": "康复医师(J21030)",
-      "company": "内蒙古航天医院",
-      "brand": "内蒙古航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=3d7126c0-2e34-4bf7-89b0-b80e3529f035",
-      "status": "open",
-      "cities": [
-        "呼和浩特"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "内蒙古",
-          "city": "呼和浩特"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "临床医学类"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "硕士研究生及以上；康复医学与理疗学、临床医学类其他专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相关资格证",
-        "规培证"
-      ],
-      "posted_at": "2026-12-02T08:54:44",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187816,
-      "title": "临床护士(J21469)",
-      "company": "通用医疗西安医院",
-      "brand": "通用医疗西安医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=293b6897-de16-480a-a46d-80443a9b32d5",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "护士/护理",
-      "category_l3": "护士",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "本科以上，符合相关专业要求",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T08:33:15",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187817,
-      "title": "临床医生(J21470)",
-      "company": "通用医疗西安医院",
-      "brand": "通用医疗西安医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=5d1db879-6cd4-4634-be3f-4e7a5f02145b",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "本科以上，符合相关专业要求",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T08:32:40",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187818,
-      "title": "超声医生(J21471)",
-      "company": "通用医疗西安医院",
-      "brand": "通用医疗西安医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=f5699d35-2613-41c8-9476-905acf5ac491",
-      "status": "open",
-      "cities": [
-        "西安"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "超声科医生",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "本科以上，符合相关专业要求",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T08:32:03",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1184835,
-      "title": "临床监查员（校招）(J17787)",
-      "company": "三生制药",
-      "brand": "三生制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WL5PN1enWAB4E2kLdBsiZ5.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://3sbio.zhiye.com/campus/detail?jobAdId=889fc1c6-789f-4dd1-bd50-c8e792517377",
-      "status": "open",
-      "cities": [
-        "北京",
-        "广州",
-        "南京",
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        },
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "临床试验",
-      "category_l3": "临床监查员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，医药相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "CET-4及以上",
-        "英语读写说能力",
-        "office办公软件应用"
-      ],
-      "posted_at": "2026-12-02T05:53:20",
-      "first_seen_at": "2026-12-03T16:15:16.567747",
-      "last_seen_at": "2026-12-30T19:21:15.006769"
-    },
-    {
-      "id": 1189513,
-      "title": "医学管培生",
-      "company": "爱美客",
-      "brand": "爱美客",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4ybJPN2BxVb42e6dAup0SXO.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://imeik.zhiye.com/social/detail?jobAdId=ffdb3394-b703-4f55-8d34-c9a31e26e69d",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "临床试验",
-      "category_l3": "临床医学经理/专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "临床医学"
-      ],
-      "graduation_requirement": "26年、27年应届生；或有医院、医疗专业实务机构从业经验人员均可，经验年限不限；",
-      "major_requirement": "统招本科及以上学历，临床医学相关专业毕业；必须有执业医师资格证；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "26年、27年应届生；或有医院、医疗专业实务机构从业经验人员均可，经验年限不限",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "执业医师资格证",
-        "文献检索能力",
-        "医学课件制作能力"
-      ],
-      "posted_at": "2026-12-02T02:48:08",
-      "first_seen_at": "2026-12-03T18:16:49.045104",
-      "last_seen_at": "2026-12-30T21:22:26.118613"
-    },
-    {
-      "id": 1187819,
-      "title": "临床医生（2027校招）(J20474)",
-      "company": "沈阳航天医院",
-      "brand": "沈阳航天医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=ce70fda6-5574-430b-92b7-ca1dbf5288c5",
-      "status": "open",
-      "cities": [
-        "沈阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "沈阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "临床医学"
-      ],
-      "graduation_requirement": "临床医生（2027校招）\n2027年应届毕业生，本科及以上学历；",
-      "major_requirement": "临床医学相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2300,
-      "salary_max": 10000,
-      "skills": [
-        "科研能力"
-      ],
-      "posted_at": "2026-12-02T02:26:25",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187820,
-      "title": "2027-护理岗2(J21417)",
-      "company": "航天中心医院",
-      "brand": "航天中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=cebd1592-c562-4f29-8036-c63be76f8439",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "护士/护理",
-      "category_l3": "护士",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "护理学"
-      ],
-      "graduation_requirement": "2027-护理岗2(J21417)\n2027年应届毕业生，本科及以上学历；",
-      "major_requirement": "护理学相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T02:10:38",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187834,
-      "title": "护理(J21467)",
-      "company": "中铁十二局集团有限公司中心医院",
-      "brand": "中铁十二局集团有限公司中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=6e2178c0-120a-497b-b031-67a4b1664d0c",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "护士/护理",
-      "category_l3": "护士",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:47:22",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187833,
-      "title": "医师(J21465)",
-      "company": "中铁十二局集团有限公司中心医院",
-      "brand": "中铁十二局集团有限公司中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=9cbd6e5b-e574-4461-88df-fbf0dfecdd19",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:47:22",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187832,
-      "title": "医师(J21466)",
-      "company": "中铁十二局集团有限公司中心医院",
-      "brand": "中铁十二局集团有限公司中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=c6ace18f-2432-4629-a283-35b66d05d16c",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:47:22",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187831,
-      "title": "医师(J21464)",
-      "company": "中铁十二局集团有限公司中心医院",
-      "brand": "中铁十二局集团有限公司中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=cc52e8ef-e927-4c47-a2bc-e443083d3532",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:47:22",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187830,
-      "title": "医师(J21463)",
-      "company": "中铁十二局集团有限公司中心医院",
-      "brand": "中铁十二局集团有限公司中心医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=6ff0df04-a0cc-4796-8726-5a746ae2c30b",
-      "status": "open",
-      "cities": [
-        "太原"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:47:22",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187841,
-      "title": "急诊科医生(J21405)",
-      "company": "四川宝石花医院",
-      "brand": "四川宝石花医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=cddf05da-7da8-48d4-8ac8-2d02f6bcf527",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "执业医师资格证"
-      ],
-      "posted_at": "2026-12-02T01:32:26",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187840,
-      "title": "疼痛科医生(J21404)",
-      "company": "四川宝石花医院",
-      "brand": "四川宝石花医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=c790b8f8-e38f-4e45-afec-ef6a0b397a43",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "其他医生职位",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各种疼痛病因和生理过程",
-        "准确诊断和评估患者病情并制定个性化治疗方案",
-        "初级及以上职称"
-      ],
-      "posted_at": "2026-12-02T01:32:26",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187839,
-      "title": "普内科医生(J21403)",
-      "company": "四川宝石花医院",
-      "brand": "四川宝石花医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=2307d674-7014-4bed-96c9-b6e81e8d5e6a",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "内科医生",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "医学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "内分泌及肾病专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-02T01:32:26",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187837,
-      "title": "临床心理中心医师(J21401)",
-      "company": "四川宝石花医院",
-      "brand": "四川宝石花医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=71a475f0-27e4-446c-9491-5da4343e3001",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "精神心理科医生",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "精神医学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，专业为:精神医学、临床医学(精神卫生方向)；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "医师资格证书",
-        "医师执业证书",
-        "精神科理论功底与临床实操能力",
-        "各类常见精神障碍与睡眠障碍的规范诊疗",
-        "精神科风险识别与处置能力"
-      ],
-      "posted_at": "2026-12-02T01:32:26",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
-    },
-    {
-      "id": 1187836,
-      "title": "神经外科医生(J21400)",
-      "company": "四川宝石花医院",
-      "brand": "四川宝石花医院",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1znjwx2qpNxoD7RFL3S92H7.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genertec.zhiye.com/campus/detail?jobAdId=30a9fc7b-089f-4ca3-9f9e-2a30858ea76b",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "医生/医技",
-      "category_l3": "外科医生",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "临床医学"
-      ],
-      "graduation_requirement": "应届毕业生",
-      "major_requirement": "大学本科以上学历，临床医学专业，专硕规培优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "执业医师证书",
-        "病历书写规范"
-      ],
-      "posted_at": "2026-12-02T01:32:26",
-      "first_seen_at": "2026-12-03T17:50:32.449127",
-      "last_seen_at": "2026-12-30T20:34:48.525246"
+      "last_seen_at": "2026-12-31T20:50:30.381927"
     }
   ]
 }
